@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Grade 10 Classmates System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    input { margin: 5px; padding: 5px; }
+    button { margin: 5px; padding: 8px 12px; }
+    #classmateList { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Grade 10 Classmates System</h1>
+
+  <input type="text" id="Name" placeholder="Name"><br>
+  <input type="text" id="Section" placeholder="Section"><br>
+  <input type="text" id="Subject" placeholder="Subject"><br>
+
+
+  <button py-click="addClassmate()">Add Classmate</button>
+  <button py-click="showList()">Show List</button>
+
+
+  <h1>Classmate List 📒</h1>
+  <div id="Who is in 10 Topaz?"></div>
+
+  <script>
+let classmates = [
+      { name: "Nathan G", section: "Ruby", subject: "Break" },
+      { name: "Joseph D", section: "Ruby", subject: "SS" },
+      { name: "Alex T", section: "Sapphire", subject: "Math" },
+      { name: "John T", section: "Sapphire", subject: "PE" },
+    ]
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
